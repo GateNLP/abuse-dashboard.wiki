@@ -1,4 +1,4 @@
-# Development
+# Developing the Dashboard
 
 Should you wish to further develop the dashboard to add new features or support for other platforms etc. this section should guide you through the process of building and running the two separate components along with notes on the applications structure.
 
@@ -25,3 +25,9 @@ Once the packages have been downloaded and installed the web application can be 
 ```
 npm start
 ```
+
+## Known Issues
+
+There are a few known issues when running the frontend separately to the backend which are mostly related to the way calls to the backend have to be proxied to the separate port number:
+
+- Links to download the CSV of selected posts do not work as the URL is handled entirely by the browser and hence is not proxied correctly.

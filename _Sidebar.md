@@ -1,6 +1,8 @@
 * [[Introduction|Home]]
 * [[Case Studies|CaseStudies]]
 * [[Deploying the Dashboard|Deployment]]
+    * [[Configuration Files|Deployment#configuration-files]]
+    * [[Build/Run the Docker Container|Deployment#building-and-running-the-docker-container]]
 * [[Developing the Dashboard|Development]]
     * [[Backend|Development#backend]]
     * [[Frontend|Development#frontend]]
