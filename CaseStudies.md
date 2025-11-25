@@ -16,13 +16,12 @@ The Chilling: A global study of online violence against women journalists
 
 ## Marianna Spring
 
-[Panorama Episode, 18th October 2021](https://www.bbc.co.uk/programmes/m0010s0w)
+This study involved Twitter data relating to the BBC Journalist Marianna Spring covering the period from the 24th March 2021 to the 7th of December 2022. The results of our analysis were used in two BBC Panarama programmes looking at online abuse/hate. The first programme entitled [Online Abuse: Why Do You Hate Me?](https://www.bbc.co.uk/programmes/m0010s0w) aired on the 18th October 2021. The second programme [Elon Musk's Twitter Storm](https://www.bbc.co.uk/programmes/m001jwb5) aired on the 6th of March 2023. In both episodes data from the analysis is explained, on camera, to Marianna.
 
-[Panorama Episode, 6th March 2023](https://www.bbc.co.uk/programmes/m001jwb5)
+![Dashboard being shown in the Panorama episode from the 6th of March 2023](CaseStudies/panorama-20230306.jpeg)
 
 
-
-## GHada Oueiss
+## Ghada Oueiss
 
 A journalist at the epicenter of online risk amid weaponized geopolitical threats
 [ICFJ Report](https://www.icfj.org/sites/default/files/2023-04/Ghada_ICFJ_Case%20Study.pdf)
