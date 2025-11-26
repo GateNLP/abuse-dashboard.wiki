@@ -1,6 +1,7 @@
 * [[Introduction|Home]]
 * [[Case Studies|CaseStudies]]
 * [[Deploying the Dashboard|Deployment]]
+    * [[Indexing Social Media Posts|Deployment#indexing-social-media-posts]]
     * [[Configuration Files|Deployment#configuration-files]]
     * [[Build/Run the Docker Container|Deployment#building-and-running-the-docker-container]]
 * [[Developing the Dashboard|Development]]
