@@ -23,10 +23,7 @@ GATE JSON stores the text of a post in the top level `text` field while almost e
 }
 ```
 
-Note that regardless of the platform the post is from the annotation listed in the `entities` section is `Tweet` and it's content must conform to the [v1.1 X/Twitter JSON](https://developer.x.com/en/docs/x-api/v1/tweets/post-and-engage/api-reference/get-statuses-show-id).
-
-[!NOTE]
-A [sample JSON file](Deployment/sample-v1.1-tweet.json) is available if the X/Twitter documentation for this format disappears.
+Note that regardless of the platform the post is from the annotation listed in the `entities` section is `Tweet` and it's content must conform to the [v1.1 X/Twitter JSON](https://developer.x.com/en/docs/x-api/v1/tweets/post-and-engage/api-reference/get-statuses-show-id) -- a [sample JSON file](Deployment/sample-v1.1-tweet.json) is available if the X/Twitter documentation for this format disappears.
 
 
 ## Configuration Files
