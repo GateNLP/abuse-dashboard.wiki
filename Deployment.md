@@ -37,7 +37,7 @@ dashboards:
     description: A slightly longer description of the dashboard
     image: <URL to an small image to use as an icon>
     from: <date in YYYY-MM-DD format>
-    to: <date as above or live>:
+    to: <date as above or live>
     index: <an Elasticsearch index pattern>
     elastic:
       host: <URL to the Elasticseach instance>
@@ -64,7 +64,9 @@ dashboards:
 
 <!-- Need to also think about documenting dedicatedIndex and the categories map... although that should probably move into the default file -->
 
-Note that multiple dashboards can be defined under the top level `dashboards` element
+Note that multiple dashboards can be defined under the top level `dashboards` element allowing one deployment to support multiple dashboards each of which could be monitoring multiple accounts.
+
+The `application.yml` file shoud be placed in the root of the repository next to the `docker-compose.yml` file.
 
 ## Building and Running the Docker Container
 

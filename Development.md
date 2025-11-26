@@ -10,7 +10,7 @@ The backend component is a standard Java [Spring Boot](https://spring.io/project
 ./mvnw spring-boot:run
 ```
 
-
+Note that when starting this way the `application.yml` [configuration file](Deployment#configuration-files) used to configure the dashboard must be in the `backend` folder rather than the top level of the repository as needed by the standard deployment: a symlink works well to keep files in sync.
 
 # Frontend
 
