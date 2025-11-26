@@ -14,3 +14,5 @@ The dashboard is divided into a number of tab. We suggest starting with the [Dat
 
 * [Dataset Overview](DatasetOverview)
 * [Abuse Overview](AbuseOverview)
+* [Abuse Triggers](AbuseTriggers)
+* [Conversation Explorer](ConversatrionExplorer)
