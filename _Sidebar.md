@@ -1,5 +1,6 @@
 * [[Introduction|Home]]
 * [[Case Studies|CaseStudies]]
+* [[User Manual|UserManual]]
 * [[Deploying the Dashboard|Deployment]]
     * [[Indexing Social Media Posts|Deployment#indexing-social-media-posts]]
     * [[Configuration Files|Deployment#configuration-files]]
