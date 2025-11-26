@@ -12,5 +12,5 @@ In the Settings, there is the option to show an anonymised version of the dashbo
 
 The dashboard is divided into a number of tab. We suggest starting with the [Dataset Overview](DatasetOverview).
 
-* [Dataset Overview](UserManual/DatasetOverview)
-* [Abuse Overview](UserManual/AbuseOverview)
+* [Dataset Overview](DatasetOverview)
+* [Abuse Overview](AbuseOverview)
