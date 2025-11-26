@@ -10,4 +10,7 @@ In the Settings, there is the option to show an anonymised version of the dashbo
 
 <!-- the common buttons should probably be documented here -->
 
-The dashboard is divided into a number of tab. We suggest starting with the [Dataset Overview](DatasetOverview.md).
+The dashboard is divided into a number of tab. We suggest starting with the [Dataset Overview](DatasetOverview).
+
+* [Dataset Overview](UserManual/DatasetOverview)
+* [Abuse Overview](UserManual/AbuseOverview)
