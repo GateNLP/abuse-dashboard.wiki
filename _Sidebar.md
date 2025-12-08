@@ -3,6 +3,8 @@
 * [[User Manual|UserManual]]
     * [[Dataset Overview|DatasetOverview]]
     * [[Abuse Overview|AbuseOverview]]
+    * [[Abuse Triggers|AbuseTriggers]]
+    * [[Conversation Explorer|ConversationExplorer]]
 * [[Deploying the Dashboard|Deployment]]
     * [[Indexing Social Media Posts|Deployment#indexing-social-media-posts]]
     * [[Configuration Files|Deployment#configuration-files]]
