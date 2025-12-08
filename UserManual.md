@@ -16,3 +16,5 @@ The dashboard is divided into a number of tab. We suggest starting with the [Dat
 * [Abuse Overview](AbuseOverview)
 * [Abuse Triggers](AbuseTriggers)
 * [Conversation Explorer](ConversatrionExplorer)
+
+_Note that it is difficult to show screenshots of every visualization within the dashboard without disclosing the names of those people being monitored. In some cases either names will be blurred or the analysis described wihtout the use of an image of the dashboard._
