@@ -13,6 +13,8 @@ Fighting an Onslaught of Online Violence
 The Chilling: A global study of online violence against women journalists
 [UNESCO Report](https://www.icfj.org/our-work/chilling-global-study-online-violence-against-women-journalists)
 
+This wide ranging report into online violence against women journalists contained two big data case studies, both of which relied upon analysis carried out used an early version of this dashboard. One of the studies extended the previous work looking at the abuse faced by Maria Ressa, while the second study looked at attacks against the investigative reporter Carole Cadwalladr.
+
 
 ## Marianna Spring
 
